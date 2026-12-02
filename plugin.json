@@ -1,0 +1,12 @@
+{
+  "name": "pixiv",
+  "displayName": "Pixiv",
+  "version": "1.0.0",
+  "description": "Search and download illustrations, rankings, and artist works from Pixiv via the /pixiv command.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/pixiv rank daily --limit 5",
+    "/pixiv search 风景 --limit 5",
+    "/pixiv 152629484"
+  ]
+}
